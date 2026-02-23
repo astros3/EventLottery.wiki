@@ -1,1 +1,1 @@
-<img width="4585" height="2106" alt="CRC Cards (301 Project)" src="https://github.com/user-attachments/assets/6641984a-b073-4604-9efa-279240e72dd3" />
+<img width="2072" height="1123" alt="CRC Cards (301 Project) (1)" src="https://github.com/user-attachments/assets/50d1ea58-8fff-4dd5-a7da-910f49f034d1" />
