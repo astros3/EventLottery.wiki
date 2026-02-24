@@ -1,1 +1,1 @@
-<img width="1100"  alt="Frame 1" src="https://github.com/user-attachments/assets/67ab66ad-f880-494e-aeb0-67fd4b047e8f" />
+<img width="10006" height="7349" alt="UI_Mockup_Astros" src="https://github.com/user-attachments/assets/d552246d-9802-46ce-a850-cd86c1495a2e" />
