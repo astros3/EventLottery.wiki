@@ -126,3 +126,12 @@
 | Update event poster | Organizer |
 | Delete event poster | Admin |
 | Provide image browsing for admin | |
+
+## GeoLocationService
+
+| Responsibilities | Collaborators |
+| :--- | :--- |
+|  |  |
+|  |  |
+|  |  |
+|  | |
