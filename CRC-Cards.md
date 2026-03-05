@@ -6,14 +6,14 @@
 | Responsibilities | Collaborators |
 | :--- | :--- |
 | Store user identity (name, email, phone) | Event |
-| Maintain role (participant, organizer, admin) | NotificationService |
+| Maintain role (entrant, organizer, admin) | NotificationService |
 | Manage notification preferences | |
 | Support device-based identification | |
 
 ---
 
 
-## Participant
+## Entrant
 
 | Responsibilities | Collaborators |
 | :--- | :--- |
@@ -36,7 +36,7 @@
 | Enable/disable geolocation requirement | NotificationService |
 | Initiate lottery draw | QRCodeService |
 | Send notifications | ExportService |
-| Cancel selected participants | |
+| Cancel selected entrants | |
 | Export final list | |
 
 ---
@@ -61,10 +61,10 @@
 | Responsibilities | Collaborators |
 | :--- | :--- |
 | Store event details | Organizer |
-| Enforce registration start/end dates | Participant |
+| Enforce registration start/end dates | Entrant |
 | Maintain waiting list | WaitingListEntry |
-| Maintain selected participants | LotteryManager |
-| Maintain accepted participants | QRCodeService |
+| Maintain selected entrants | LotteryManager |
+| Maintain accepted entrants | QRCodeService |
 | Enforce capacity limit | |
 | Store event poster | |
 
@@ -75,9 +75,9 @@
 
 | Responsibilities | Collaborators |
 | :--- | :--- |
-| Represent participant interest in event | Participant |
+| Represent entrant interest in event | Entrant |
 | Track status (waiting, selected, etc.) | Event |
-| Store join timestamp | |
+| Store join timestamp | GeolocationService |
 | Store optional geolocation | |
 
 ---
@@ -87,10 +87,10 @@
 
 | Responsibilities | Collaborators |
 | :--- | :--- |
-| Randomly select participants | Event |
+| Randomly select entrants | Event |
 | Enforce event capacity | WaitingListEntry |
 | Handle replacement selection | NotificationService |
-| Update participant selection status | |
+| Update entrant selection status | |
 
 ---
 
@@ -131,7 +131,7 @@
 
 | Responsibilities | Collaborators |
 | :--- | :--- |
-|  |  |
-|  |  |
-|  |  |
-|  | |
+| Capture device location | Entrant |
+| Validate location against event rules  | WaitingListEntry |
+| Attach location to waiting list entry | Event |
+| Provide location data for map display | Organizer |
