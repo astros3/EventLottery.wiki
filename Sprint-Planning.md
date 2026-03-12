@@ -41,3 +41,33 @@ Project Submission | Team | 2026-03-13 | 2026-03-13 | 1 | COMPLETED | Deadline: 
 
 </body>
 </html>
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+
+Date | Member | Condensed Activity Notes
+-- | -- | --
+Mar 4 | Cho | Initialized DeviceIdManager for hardware-less identification.
+  | Tanmay | Set up QR code generation logic for promotional event posters.
+Mar 5 | Mann | Drafted geolocation validation classes for entrant registration.
+  | Habeeb | Developed XML for "Selected" screen and integrated CountDownTimer.
+Mar 6 | Huayu | Architected base XML layout structures and view hierarchies.
+  | Tanmay | Refined UML diagrams for the refactored Model-View pattern.
+Mar 7 | Huayu | Bound XML layouts to Java Activity files; handled lifecycle events.
+  | Cho | Implemented entrant count logic for waitlist transparency.
+Mar 8 | Huayu | Polished Activity logic; prepared classes for Firebase connection.
+  | Habeeb | Finalized InvitationResponseFragment navigation and back-button logic.
+Mar 9 | Huayu | Froze frontend assets; completed layout optimization for multiple screens.
+  | Mann | Began Firestore integration for real-time waitlist synchronization.
+Mar 10 | Huayu | Established Firestore-to-Activity listeners and added Javadoc comments.
+  | Habeeb | Implemented "Rejected" state UI and "Request to Join Again" logic.
+Mar 11 | Huayu | Developed WelcomeActivity logic and its corresponding XML layout.
+  | Cho | Verified Device ID persistence across application restarts.
+Mar 12 | Huayu | Performed final XML theme polishing and navigation flow verification.
+  | All | Completed final code review, documentation, and bug squashing for DDL.
+Mar 13 | TEAM | DDL: Final Submission and APK Generation.
+
+</body></html><!--EndFragment-->
+</body>
+</html>
