@@ -3,7 +3,7 @@
 ## Sprint 1  
 **Duration:** March 4 – March 8, 2026  
 
-### Week 1 (Mar 4 – Mar 6)
+### Week 1 (Mar 4 – Mar 8)
 
 | User Stories / Tasks | Responsible |
 |---|---|
