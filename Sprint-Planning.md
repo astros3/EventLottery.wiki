@@ -36,7 +36,7 @@
 | US 02.03.01, US 02.01.04, US 02.01.01 | Tanmay |
 | US 01.06.01, US 02.04.01 | Cho |
 | US 03.01.01, US 03.04.01 | Huayu |
-| UML Diagram | Sadman |
+| UML Diagram | Sadman | Mann | Huayu | Cho |
 
 ### Week 2 Milestones / Review Notes
 
