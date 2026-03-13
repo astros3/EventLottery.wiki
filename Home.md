@@ -1,1 +1,1 @@
-Welcome to the projectPart2 wiki!
+Welcome to the EventLottery wiki!
