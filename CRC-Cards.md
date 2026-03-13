@@ -35,7 +35,7 @@
 | :--- | :--- |
 | Create events | Event |
 | Edit event information | Event |
-| Delete events | Event |
+| Delete events created by that device ID| Event |
 | Upload event poster | ImageService |
 | Generate event QR code | QRCodeService |
 | Initiate lottery draw | LotteryManager |
