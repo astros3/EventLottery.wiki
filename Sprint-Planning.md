@@ -9,7 +9,7 @@
 |---|---|
 | US 01.07.01, US 01.05.04 | Cho |
 | US 01.01.01, US 01.01.02, US 01.06.02, US 02.02.03 | Tanmay |
-| US 02.02.02, US 02.06.01 | Mann |
+| US 02.06.03, US 02.06.01 | Mann |
 | US 01.05.02, US 01.05.01 | Habeeb |
 | US 01.01.03, US 01.02.03 | Huayu |
 
@@ -18,7 +18,7 @@
 - QR generation library initialized and QR scanning logic implemented.
 - Device ID based identification system integrated with entrant profiles.
 - Base layouts and UI structures for event interactions implemented.
-- Geolocation validation and waitlist management logic implemented.
+- Waitlist management and final list logic implemented.
 - Navigation flow between profiles and lottery status screens completed.
 - Initial Firestore database connection and testing performed.
 
@@ -45,7 +45,7 @@
 - Lottery draw logic implemented for selecting entrants.
 - Geolocation requirement toggle added to events.
 - "Rejected" UI and re-entry logic implemented.
-- Welcome page and onboarding screens finalized.
+- Welcome page and onboarding screens finalized and implemented.
 - UML architectural diagrams completed.
 
 ---
@@ -56,7 +56,7 @@
 |---|---|
 | Final Bug Fixing & QA | All |
 | System Integration | All |
-| APK Generation | All |
+| APK Generation and JavaDocs| Tanmay and Mann |
 | Project Submission | Team |
 
 ---
