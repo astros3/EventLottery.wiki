@@ -5,13 +5,13 @@
 <body>
 <!--StartFragment--><html><head></head><body>
 
-Task / User Story | Responsible | Start Date | End Date | Duration (Days) | Status |
--- | -- | -- | -- | -- | -- 
-US 01.07.01, 1.05.04 | Cho | 2026-03-04 | 2026-03-06 | 3 | COMPLETED | 
-US 01.01.01, 01.01.02, 01.06.02, 02.02.03 | Tanmay | 2026-03-04 | 2026-03-05 | 2 | COMPLETED | 
-US 02.02.02, 02.06.01  | Mann | 2026-03-05 | 2026-03-07 | 3 | COMPLETED | 
-US 01.05.02, 1.05.01 | Habeeb | 2026-03-05 | 2026-03-07 | 3 | COMPLETED | 
-US 01.01.03, 01.02.03  | Huayu | 2026-03-06 | 2026-03-08 | 3 | COMPLETED | 
+Task / User Story | Responsible | Duration (Days) | Status |
+-- | -- | -- | -- 
+US 01.07.01, 1.05.04 | Cho | 3 | COMPLETED | 
+US 01.01.01, 01.01.02, 01.06.02, 02.02.03 | Tanmay | 2 | COMPLETED | 
+US 02.02.02, 02.06.01  | Mann | 3 | COMPLETED | 
+US 01.05.02, 1.05.01 | Habeeb | 3 | COMPLETED | 
+US 01.01.03, 01.02.03  | Huayu | 3 | COMPLETED | 
 
 </body></html><!--EndFragment-->
 </body>
@@ -25,16 +25,16 @@ US 01.01.03, 01.02.03  | Huayu | 2026-03-06 | 2026-03-08 | 3 | COMPLETED |
 <!--StartFragment--><html><head></head><body>
 
 
-Task / User Story | Responsible | Start Date | End Date | Duration (Days) | Status 
--- | -- | -- | -- | -- | -- 
-US 1.02.01, 1.02.02, 1.05.03 | Habeeb | 2026-03-09 | 2026-03-10 | 2 | COMPLETED 
-US 02.05.02, 2.02.01 | Mann | 2026-03-09 | 2026-03-11 | 3 | COMPLETED | 
-US 02.03.01, 2.01.04, 2.01.01 | Tanmay | 2026-03-09 | 2026-03-11 | 3 | COMPLETED | 
-US 1.06.01, 02.04.01 | Cho | 2026-03-10 | 2026-03-12 | 3 | COMPLETED | 
-UML Diagram | Sadman | 2026-03-09 | 2026-03-10 | 2 | COMPLETED 
-US 03.01.01, 03.04.01 | Huayu | 2026-03-11 | 2026-03-12 | 2 | COMPLETED | 
-Final Bug Fixing & QA | All | 2026-03-12 | 2026-03-13 | 2 | COMPLETED |
-Project Submission | Team | 2026-03-13 | 2026-03-13 | 1 | COMPLETED | 
+Task / User Story | Responsible | Duration (Days) | Status 
+-- | -- | -- | -- 
+US 1.02.01, 1.02.02, 1.05.03 | Habeeb | 2 | COMPLETED 
+US 02.05.02, 2.02.01 | Mann | 3 | COMPLETED | 
+US 02.03.01, 2.01.04, 2.01.01 | Tanmay | 3 | COMPLETED | 
+US 1.06.01, 02.04.01 | Cho | 3 | COMPLETED | 
+UML Diagram | Sadman | 2 | COMPLETED 
+US 03.01.01, 03.04.01 | Huayu | 2 | COMPLETED | 
+Final Bug Fixing & QA | All | 2 | COMPLETED |
+Project Submission | Team | 1 | COMPLETED | 
 
 </body></html><!--EndFragment-->
 </body>
