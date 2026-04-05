@@ -1,1 +1,0 @@
-![UI Mockup Astros](images/CMPUT_mockup_UI.svg)
