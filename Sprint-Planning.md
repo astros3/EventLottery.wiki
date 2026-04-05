@@ -67,3 +67,21 @@
 - UI flows, database integration, and QR-based event access were tested.
 - Team members reviewed progress and resolved issues like merge conflicts collaboratively.
 - Final sprint focused on bug fixes, documentation, and final submission.
+
+
+
+
+# PROJECT PART 4
+
+## Sprint 1  
+**Duration:** March 15 – March 22, 2026  
+
+
+| User Stories / Tasks | Responsible |
+|---|---|
+| US 02.07.01, US 02.07.02, US 02.07.03 | Cho |
+| US 02.04.02, US 01.02.04, US 02.06.02 | Tanmay |
+| US 02.02.02, US 02.05.01, US 02.05.03 | Mann |
+| US 03.05.01, US 03.03.01, US 03.06.01 | Habeeb |
+| US 03.02.01, US 03.07.01, US 03.08.01 | Huayu |
+| US 01.04.01, US 01.04.02, US 01.04.03 | Sadman |
