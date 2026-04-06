@@ -1,4 +1,3 @@
-
 # Event Lottery CRC Cards
 
 ---
@@ -13,6 +12,17 @@
 | Store admin profile in `admins/{adminId}` | AdminProfile |
 | Notification preferences on profiles | Entrant, Organizer; NotificationHelper |
 | Persist FCM token on user/organizer documents | MyFirebaseMessagingService, Firestore |
+
+---
+
+## Device Identity / Role Gateway
+
+| Responsibilities | Collaborators |
+| :--- | :--- |
+| Provide persistent device-scoped identity | DeviceIdManager |
+| Route user into entrant, organizer, or admin flow | WelcomePageActivity |
+| Check whether a profile exists for a selected role | Entrant, Organizer, AdminProfile, Firestore |
+| Gate admin access based on Firestore `admins/{deviceId}` | AdminProfile, Firestore |
 
 ---
 
@@ -75,6 +85,19 @@
 
 ---
 
+## Event Discovery / FilterCriteria
+
+| Responsibilities | Collaborators |
+| :--- | :--- |
+| Store entrant-side filter criteria (keyword, type, distance, registration-open) | EventFilterCriteria |
+| Apply keyword, type, distance, and registration filters to events | EventFilterUtils, Event |
+| Control private event visibility on entrant list and map | EventFilterUtils, Event |
+| Parse Firestore event documents for list/map display | EventFirestoreParser, Event |
+| Provide map marker data for events with coordinates | EventMapClusterItem, EntrantMapActivity |
+| Support filtered list and filtered map browsing | EntrantMainScreenActivity, EntrantMapActivity |
+
+---
+
 ## WaitingListEntry
 
 | Responsibilities | Collaborators |
@@ -91,22 +114,25 @@
 
 | Responsibilities | Collaborators |
 | :--- | :--- |
-| Randomly select entrants from PENDING pool | WaitingListEntry |
-| Update selection status and invitation timestamps | WaitingListEntry |
-| Notify winners and non-winners (main draw) | NotificationHelper |
-| Run single replacement draw without loss notifications to others | WaitingListEntry, NotificationHelper |
+| Randomly select entrants from PENDING pool | LotteryDraw, WaitingListEntry |
+| Update selected entrant status and invitation timestamps | LotteryDraw, LotteryRedrawHelper, WaitingListEntry |
+| Notify winners after lottery selection | NotificationHelper |
+| Notify non-winners during main lottery draw | NotificationHelper |
+| Run replacement redraw without sending loss notifications to everyone else | LotteryRedrawHelper, WaitingListEntry, NotificationHelper |
 | Respect pending pool size vs. requested draw count | Event, UI |
 
 ---
 
-## NotificationService
+## Notification Infrastructure
 
 | Responsibilities | Collaborators |
 | :--- | :--- |
-| Send lottery and private-invite notifications to entrants | Entrant, WaitingListEntry, Event |
-| Log notification copies for admin review | Firestore (`notificationStorageAdmin`), Admin |
-| Respect notification preferences | Entrant |
-| Deliver OS notifications for FCM (with service) | MyFirebaseMessagingService, Entrant |
+| Store entrant notifications in Firestore `users/{deviceId}/notifications` | NotificationHelper, InAppNotification, Firestore |
+| Mirror notification copies to admin log storage | NotificationHelper, AdminNotificationLogControlScreenActivity, Firestore |
+| Register and update FCM token on role profile documents | MyFirebaseMessagingService, WelcomePageActivity, Firestore |
+| Create app notification channel for OS notifications | NotificationChannelHelper |
+| Deliver OS notification banners for push or mirrored notifications | MyFirebaseMessagingService, EntrantNotificationBridge |
+| Respect entrant notification preferences before sending | Entrant, NotificationHelper |
 
 ---
 
@@ -139,3 +165,16 @@
 | Show entrant location to organizer (map / geocode) | GeolocationFragment, Entrant, Firestore |
 | Show event venue on map | EventLocationFragment, Event |
 | Support entrant event map and filters | EntrantMapActivity, Event |
+
+---
+
+## Accessibility / Base UI Support
+
+| Responsibilities | Collaborators |
+| :--- | :--- |
+| Persist accessibility mode preference across app restarts | AppPreferences |
+| Apply accessibility mode across activities | BaseActivity |
+| Adjust font scaling when accessibility mode is enabled | BaseActivity |
+| Apply accessibility color rendering/filtering across screens | BaseActivity |
+| Enlarge small touch targets when accessibility services are active | AccessibilityUtils |
+| Support accessible UI behavior for clickable/focusable views | AccessibilityUtils |
