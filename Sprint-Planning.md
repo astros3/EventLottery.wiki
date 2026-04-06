@@ -82,7 +82,7 @@
 | US 02.07.01, US 02.07.02, US 02.07.03 | Cho |
 | US 02.04.02, US 01.02.04, US 02.06.02 | Tanmay |
 | US 02.02.02, US 02.05.01, US 02.05.03 | Mann |
-| US 03.05.01, US 03.03.01, US 03.06.01 | Habeeb |
+| US 01.01.04, US 03.05.01, US 03.03.01 | Habeeb |
 | US 03.02.01, US 03.07.01, US 03.08.01 | Huayu |
 | US 01.04.01, US 01.04.02, US 01.04.03 | Sadman |
 
@@ -90,3 +90,17 @@
 
 * Implemented notification sending function by organizers to different types of entrants
 * 
+
+
+## Sprint 2 (Mar 23 – Mar 30)
+
+| User Stories / Tasks | Responsible |
+|---|---|
+| US 02.06.04, US 01.08.01, US 01.08.02 | Cho |
+| US 02.06.05, US 02.02.03, US 02.01.03, US 02.08.02 | Tanmay |
+| US 01.01.04, US 01.01.05, US 01.01.06 | Mann |
+| US 03.06.01, US 03.09.01, US 01.09.01 | Habeeb |
+| US 02.08.01, US 03.10.01 | Huayu |
+| US 01.05.05, US 01.05.06, US 01.05.07 | Sadman
+
+
