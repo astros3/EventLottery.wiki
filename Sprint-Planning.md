@@ -122,8 +122,8 @@
 | User Stories / Tasks | Responsible |
 |---|---|
 | Testing, UML, Sprint Planning | Cho |
-| Extensive testing, bug fixes, Wow-Factor 2 | Tanmay |
-| Extensive testing, bug fixes, Wow-Factor 3 | Mann |
+| Extensive testing, bug fixes, Wow-Factor 2, Integration | Tanmay |
+| Extensive testing, bug fixes, Wow-Factor 3, Integration | Mann |
 | CRC cards, testing, UML | Habeeb |
 | UML, updating UI mockups, testing | Huayu |
 | UML, updating UI mockups, testing | Sadman |
