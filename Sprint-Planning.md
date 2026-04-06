@@ -73,8 +73,7 @@
 
 # PROJECT PART 4
 
-## Sprint 1  
-**Duration:** March 15 – March 22, 2026  
+## Sprint 1 (Mar 15 – Mar 22) 
 
 
 | User Stories / Tasks | Responsible |
@@ -88,8 +87,12 @@
 
 ## Sprint 1 Milestones and Review Notes
 
-* Implemented notification sending function by organizers to different types of entrants
-* 
+* Implemented full notification system (waiting list, selected, cancelled, win/lose, opt-out)
+* Developed core lottery flow, including selection, replacement draws, and entrant cancellation
+* Added key organizer features such as event poster updates and map-based entrant tracking
+* Began event filtering functionality based on availability and capacity
+* Expanded admin controls for browsing profiles, removing images, and managing users
+* Conducted initial testing and integration of core features
 
 
 ## Sprint 2 (Mar 23 – Mar 30)
@@ -105,7 +108,12 @@
 
 ## Sprint 2 Milestones and Review Notes
 
-*
+* Implemented entrant cancellation, commenting system (post/view), and admin image browsing
+* Added event search and filtering features, including combined keyword + filter functionality
+* Developed notification flows for co-organizer and private event invitations
+* Expanded organizer and admin controls for comment moderation and event management
+* Began implementation of private event workflows and CSV export functionality
+* Conducted testing and integration to ensure stability across new features
 
 
 ## Sprint 3 (Mar 31 - April 6)
@@ -125,5 +133,5 @@
 * Team members reviewed overall progress and finalized documentation for submission
 * Minor UI adjustments made to improve usability and polish the app experience
 * Ensured all user stories met criteria and were fully integrate
-* Final code cleanup and consistency checks completed across the project.
+* Final code cleanup and consistency checks completed across the project
 * Focused on bug fixes, testing and final submission
