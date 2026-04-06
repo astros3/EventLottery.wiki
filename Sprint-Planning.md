@@ -103,6 +103,10 @@
 | US 02.08.01, US 03.10.01 | Huayu |
 | US 01.05.05, US 01.05.06, US 01.05.07 | Sadman
 
+## Sprint 2 Milestones and Review Notes
+
+*
+
 
 ## Sprint 3 (Mar 31 - April 6)
 
@@ -114,3 +118,12 @@
 | CRC cards, testing, UML | Habeeb |
 | UML, updating UI mockups, testing | Huayu |
 | UML, updating UI mockups, testing | Sadman |
+
+## Sprint 3 Milestones and Review Notes
+
+* Frequent team meetings held to practice and refine the full app demo flow
+* Team members reviewed overall progress and finalized documentation for submission
+* Minor UI adjustments made to improve usability and polish the app experience
+* Ensured all user stories met criteria and were fully integrate
+* Final code cleanup and consistency checks completed across the project.
+* Focused on bug fixes, testing and final submission
