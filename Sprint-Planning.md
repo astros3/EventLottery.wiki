@@ -85,3 +85,8 @@
 | US 03.05.01, US 03.03.01, US 03.06.01 | Habeeb |
 | US 03.02.01, US 03.07.01, US 03.08.01 | Huayu |
 | US 01.04.01, US 01.04.02, US 01.04.03 | Sadman |
+
+## Sprint 1 Milestones and Review Notes
+
+* Implemented notification sending function by organizers to different types of entrants
+* 
