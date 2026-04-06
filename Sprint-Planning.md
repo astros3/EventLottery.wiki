@@ -101,7 +101,7 @@
 |---|---|
 | US 02.06.04, US 01.08.01, US 01.08.02 | Cho |
 | US 02.06.05, US 02.02.03, US 02.01.03, US 02.08.02 | Tanmay |
-| US 01.01.04, US 01.01.05, US 01.01.06 | Mann |
+| US 01.01.04, US 01.01.05, US 01.01.06, Wow-Factor 1 | Mann |
 | US 03.06.01, US 03.09.01, US 01.09.01 | Habeeb |
 | US 02.08.01, US 03.10.01 | Huayu |
 | US 01.05.05, US 01.05.06, US 01.05.07 | Sadman
@@ -109,6 +109,7 @@
 ## Sprint 2 Milestones and Review Notes
 
 * Implemented entrant cancellation, commenting system (post/view), and admin image browsing
+* Implemented Wow-factor 1 for entrants to see events nearby on a map and participate
 * Added event search and filtering features, including combined keyword + filter functionality
 * Developed notification flows for co-organizer and private event invitations
 * Expanded organizer and admin controls for comment moderation and event management
@@ -121,8 +122,8 @@
 | User Stories / Tasks | Responsible |
 |---|---|
 | Testing, UML, Sprint Planning | Cho |
-| Extensive testing, bug fixes | Tanmay |
-| Extensive testing, bug fixes | Mann |
+| Extensive testing, bug fixes, Wow-Factor 2 | Tanmay |
+| Extensive testing, bug fixes, Wow-Factor 3 | Mann |
 | CRC cards, testing, UML | Habeeb |
 | UML, updating UI mockups, testing | Huayu |
 | UML, updating UI mockups, testing | Sadman |
@@ -130,6 +131,7 @@
 ## Sprint 3 Milestones and Review Notes
 
 * Frequent team meetings held to practice and refine the full app demo flow
+* Implemented wow-factors for accessibility mode and pdf generation for final list
 * Team members reviewed overall progress and finalized documentation for submission
 * Minor UI adjustments made to improve usability and polish the app experience
 * Ensured all user stories met criteria and were fully integrate
