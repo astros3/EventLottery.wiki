@@ -104,3 +104,13 @@
 | US 01.05.05, US 01.05.06, US 01.05.07 | Sadman
 
 
+## Sprint 3 (Mar 31 - April 6)
+
+| User Stories / Tasks | Responsible |
+|---|---|
+| Testing, UML, Sprint Planning | Cho |
+| Extensive testing, bug fixes | Tanmay |
+| Extensive testing, bug fixes | Mann |
+| CRC cards, testing, UML | Habeeb |
+| UML, updating UI mockups, testing | Huayu |
+| UML, updating UI mockups, testing | Sadman |
